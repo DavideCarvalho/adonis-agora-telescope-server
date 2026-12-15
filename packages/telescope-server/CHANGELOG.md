@@ -1,5 +1,11 @@
 # @adonis-agora/telescope-server
 
+## 0.1.2
+
+### Patch Changes
+
+- [#5](https://github.com/DavideCarvalho/adonis-agora-telescope-server/pull/5) [`7245585`](https://github.com/DavideCarvalho/adonis-agora-telescope-server/commit/724558528b4f8b7f00af310688604adaca33fc70) Thanks [@DavideCarvalho](https://github.com/DavideCarvalho)! - chore(deps): refresh dependency versions within patch/minor ranges.
+
 ## 0.1.1
 
 ### Patch Changes
