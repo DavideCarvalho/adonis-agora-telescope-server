@@ -71,9 +71,7 @@ export interface TenantTelescopeServerConfig {
 }
 
 export type TelescopeServerConfig =
-  | StandaloneTelescopeServerConfig
-  | ControlPlaneTelescopeServerConfig
-  | TenantTelescopeServerConfig;
+  StandaloneTelescopeServerConfig | ControlPlaneTelescopeServerConfig | TenantTelescopeServerConfig;
 
 const PREFIX = '[@adonis-agora/telescope-server]';
 
